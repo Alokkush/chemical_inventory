@@ -1,0 +1,32 @@
+{
+    "appearance": {
+        "mode": "Light",
+        "theme": "blue",
+        "font_size": 12,
+        "table_font_size": 11
+    },
+    "behavior": {
+        "confirm_delete": true,
+        "show_tooltips": true,
+        "auto_save": false,
+        "save_interval": 300
+    },
+    "backup": {
+        "auto_backup": false,
+        "backup_interval": 7,
+        "max_backups": 10,
+        "compression": true
+    },
+    "notifications": {
+        "low_stock_alert": true,
+        "expiry_warning_days": 30,
+        "email_notifications": false
+    },
+    "security": {
+        "session_timeout": 3600,
+        "password_expiry_days": 90,
+        "min_password_length": 8,
+        "pin_enabled": false,
+        "pin_code": "8899"
+    }
+}
